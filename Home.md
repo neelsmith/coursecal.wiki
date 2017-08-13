@@ -35,3 +35,12 @@ Example:
     [Second-declension nouns](assignment2) # Quiz on Friday
 
 In these three entries, the first entry has a tag indicating that class will not be held that day.  The second entry has only a topic for the day;  the third entry has both a topic for the and a reminder/note.
+
+
+### Composite example
+
+
+    ## Week 1
+    First-year advising @none #
+    [Introduction to course](assignment1)
+    [Second-declension nouns](assignment2) # Quiz on Friday
