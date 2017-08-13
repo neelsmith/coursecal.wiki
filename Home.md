@@ -28,7 +28,7 @@ defines a second-level heading with label `Part 2`
 - the topic may include tags that are not parsed as part of the topic label, but associate a value with a day.  Defined tags at present are: `@none`, meaning "No class meeting this day."  Example;
 
 
-    First-year advising @none #
+    `First-year advising @none #`
     `[Introduction to course](assignment1)`
     `[Second-declension nouns](assignment2) # Quiz on Friday`
 
