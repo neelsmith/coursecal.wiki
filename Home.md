@@ -16,7 +16,11 @@ What you need:
 
 ### Structure of header lines
 
-The number of `#`s gives the level of the heading, just like markdown.
+The number of `#`s gives the level of the heading, just like markdown. Example:
+
+    ## Part 2
+
+defines a second-level heading with label `Part 2`
 
 ### Structure of day entries 
 
