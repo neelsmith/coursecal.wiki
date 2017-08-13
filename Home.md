@@ -25,13 +25,13 @@ defines a second-level heading with label `Part 2`
 ### Structure of day entries 
 
 - may have two `#`-delimited parts:  the topic of the day; weekly notes or reminders
-- the topic may include tags that are not parsed as part of the topic label, but associate a value with a day.  Defined tags at present are: `@none`, meaning "No class meeting this day."  Example;
+- the topic may include tags that are not parsed as part of the topic label, but associate a value with a day.  Defined tags at present are: `@none`, meaning "No class meeting this day."  
+
+Example:
 
 
-    `First-year advising @none #`
-
-    `[Introduction to course](assignment1)`
-
-    `[Second-declension nouns](assignment2) # Quiz on Friday`
+    First-year advising @none #`
+    [Introduction to course](assignment1)
+    [Second-declension nouns](assignment2) # Quiz on Friday
 
 Note that
