@@ -31,3 +31,5 @@ defines a second-level heading with label `Part 2`
     First-year advising @none #
     [Introduction to course](assignment1)
     [Second-declension nouns](assignment2) # Quiz on Friday
+
+Note that
