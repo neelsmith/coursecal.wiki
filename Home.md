@@ -4,3 +4,24 @@ What you need:
 
 - a `.yaml` file configuring your course for a particular semester
 - a text file with a sequence of topics
+
+## Structure of `.yaml` configuration
+
+## Structure of topics file
+
+- empty lines are ignored
+- two types of content lines:  
+    1. lines starting with one or more `#` are treated as (sub)section headings like markdown headers.  
+    2. other lines are treated as the entry for a given day.
+
+### Structure of header lines
+
+The number of `#`s gives the level of the heading, just like markdown.
+
+### Structure of day entries 
+
+- may have two `#`-delimited parts:  the topic of the day; weekly notes or reminders
+- the topic may include tags that are not parsed as part of the topic label, but associate a value with a day.  Defined tags at present are: `@none`, meaning "No class meeting this day."
+
+
+## Examples
