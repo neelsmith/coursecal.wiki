@@ -5,6 +5,26 @@ What you need:
 - a `.yaml` file configuring your course for a particular semester
 - a text file with a sequence of topics
 
+## Building a calendar page
+
+Create a `Schedule` from the topics file and `.yaml` file
+
+```scala
+import edu.holycross.shot.coursecal._
+
+val conf = "src/test/resources/coins.yaml"
+val topics = "src/test/resources/coins.txt"
+
+val sched = Schedule(topics, conf)
+```
+The schedule object can create a markdown page:
+
+```
+val md = sched.markdownCalendar
+import java.io.PrintWriter("schedule.md"){write(md);close;}
+```
+
+
 ## Structure of `.yaml` configuration
 
 ## Structure of topics file
